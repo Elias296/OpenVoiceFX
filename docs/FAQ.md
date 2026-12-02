@@ -18,7 +18,7 @@ OpenVoiceFX accepts the Waveform v1 ONNX interface described in [the model guide
 
 ## Why do some packages have size limits?
 
-Audio and board readers enforce bounded file and decoded sizes to keep damaged files from exhausting memory. The sound library has no item-count quota. Several sounds can play simultaneously, with a bounded real-time playback pool.
+Audio and board readers enforce bounded file and decoded sizes to keep damaged files from exhausting memory. The sound library has no item-count quota. Several sounds can play simultaneously, with a bounded real-time playback pool. The in-memory recorder holds up to five minutes at the engine rate. Save or discard the current clip before starting another recording.
 
 ## Can I publish a voice or soundboard?
 
