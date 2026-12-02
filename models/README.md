@@ -1,0 +1,7 @@
+# Local ONNX voice conversion
+
+OpenVoiceFX accepts the **OpenVoiceFX Waveform v1** contract. This is a float32 mono waveform to waveform interface at 16 kHz. A graph must expose exactly one input called `audio` and one output called `converted`, with shape `[1, N]`. OpenVoiceFX probes 512, 1024 and 2048 frames. Models must be self-contained and use one of the [supported operators](../crates/voice-conversion/src/model_format.rs). RVC projects and checkpoint formats require an exporter that meets this interface and its operator constraints. Pickle, custom operators and model downloads are outside this contract.
+
+The included **Graphite** model is an original timbre converter, trained exclusively on procedural voiced-resonator samples with randomized fundamentals, formants and noise. The teacher emphasizes midrange harmonics with a smooth nonlinear saturation curve. The exported causal-free convolutional network runs block-wise and preserves the duration. Its audible result is a subtle synthetic color. See `scripts/train-graphite.py` for the training inputs, optimization and export. The model weights are MIT-licensed.
+
+Set up the CPU runtime using [the Windows guide](../docs/INSTALL.md). The optional CUDA runtime requires the matching NVIDIA CUDA and cuDNN DLLs. Select Auto to attempt CUDA first with CPU fallback. The provider displayed in the app is the provider selected for the running model. Import a voice model only if you have the right to use the model and the voice. Imports are local, and audio is never sent outside the app.

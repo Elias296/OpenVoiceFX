@@ -1,0 +1,32 @@
+[
+  {
+    "id": "signal-ping",
+    "name": "Signal Ping",
+    "category": "Essentials"
+  },
+  {
+    "id": "arcade-up",
+    "name": "Arcade Up",
+    "category": "Essentials"
+  },
+  {
+    "id": "deep-impact",
+    "name": "Deep Impact",
+    "category": "Cinematic"
+  },
+  {
+    "id": "laser-sweep",
+    "name": "Laser Sweep",
+    "category": "Sci-Fi"
+  },
+  {
+    "id": "soft-chime",
+    "name": "Soft Chime",
+    "category": "Essentials"
+  },
+  {
+    "id": "airlock",
+    "name": "Airlock",
+    "category": "Sci-Fi"
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "$schema": "../node_modules/@tauri-apps/cli/config.schema.json",
+  "productName": "OpenVoiceFX",
+  "version": "0.1.0",
+  "identifier": "io.github.openvoicefx.studio",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [{ "label": "main", "title": "OpenVoiceFX", "width": 1440, "height": 900, "minWidth": 740, "minHeight": 580, "decorations": false, "dragDropEnabled": true }],
+    "security": {
+      "csp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost; img-src 'self' data:; style-src 'self'; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'",
+      "devCsp": "default-src 'self'; connect-src 'self' ipc: http://ipc.localhost ws://localhost:1420; img-src 'self' data:; style-src 'self' 'unsafe-inline'; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'",
+      "capabilities": ["desktop"]
+    }
+  },
+  "bundle": {
+    "active": true,
+    "useLocalToolsDir": true,
+    "targets": ["nsis"],
+    "icon": ["icons/icon.ico", "icons/128x128.png"],
+    "publisher": "OpenVoiceFX contributors",
+    "shortDescription": "Local voice effects and soundboard",
+    "resources": { "../../../LICENSE": "LICENSE", "../../../THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md", "runtime/": "runtime/" },
+    "windows": {
+      "webviewInstallMode": { "type": "downloadBootstrapper", "silent": true },
+      "nsis": { "installMode": "currentUser", "languages": ["English", "German"] }
+    }
+  }
+}

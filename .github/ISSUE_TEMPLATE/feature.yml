@@ -1,0 +1,16 @@
+name: Feature request
+description: Describe an improvement to OpenVoiceFX
+title: "[Feature] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: Workflow you want to improve
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected outcome
+    validations:
+      required: true

@@ -1,0 +1,23 @@
+name: Bug report
+description: Report a reproducible OpenVoiceFX issue
+title: "[Bug] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: OpenVoiceFX version and Windows version
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Reproduction steps
+      description: Include device class, sample rate and buffer if relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Expected and observed behavior
+    validations:
+      required: true

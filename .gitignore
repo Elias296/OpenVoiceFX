@@ -1,0 +1,16 @@
+node_modules/
+dist/
+target/
+playwright-report/
+test-results/
+*.log
+.env
+.env.*
+*.onnx.data
+*.dll
+.DS_Store
+.vscode/
+.idea/
+apps/desktop/src-tauri/runtime/*
+!apps/desktop/src-tauri/runtime/README.md
+apps/desktop/src-tauri/gen/

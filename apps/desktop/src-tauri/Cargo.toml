@@ -1,0 +1,29 @@
+[package]
+name = "openvoicefx"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Local voice and soundboard studio"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-dialog = "2"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-autostart = "2"
+serde.workspace = true
+serde_json.workspace = true
+tempfile.workspace = true
+audio-effects.workspace = true
+audio-engine.workspace = true
+audio-routing.workspace = true
+soundboard.workspace = true
+voice-conversion.workspace = true
+ureq = { version = "3", default-features = false, features = ["native-tls"] }
+sysinfo = { version = "0.39", default-features = false, features = ["system"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_System_Performance", "Win32_System_Threading"] }

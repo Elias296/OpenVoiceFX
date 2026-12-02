@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "name": "OpenVoiceFX starter catalog",
+  "voices": [
+    {
+      "schema": 1,
+      "id": "signal-sprite",
+      "name": "Signal Sprite",
+      "nameDe": "Signalgeist",
+      "category": "custom",
+      "description": "A bright voice with a playful chorus and short reflections.",
+      "descriptionDe": "Eine helle Stimme mit verspieltem Chorus und kurzen Reflexionen.",
+      "license": "MIT",
+      "version": "1.0.0",
+      "effects": [
+        {
+          "kind": "pitch",
+          "enabled": true,
+          "values": [
+            3,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "kind": "chorus",
+          "enabled": true,
+          "values": [
+            2.1,
+            4,
+            43,
+            0
+          ]
+        },
+        {
+          "kind": "delay",
+          "enabled": true,
+          "values": [
+            51,
+            22,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "night-station",
+      "name": "Night Station",
+      "nameDe": "Nachtfunk",
+      "category": "custom",
+      "description": "Narrow low-mid transmission with a soft tail.",
+      "descriptionDe": "Schmaler Funkklang in den unteren Mitten mit kurzem Ausklang.",
+      "license": "MIT",
+      "version": "1.0.0",
+      "effects": [
+        {
+          "kind": "equalizer",
+          "enabled": true,
+          "values": [
+            -14,
+            4,
+            -16,
+            0
+          ]
+        },
+        {
+          "kind": "compressor",
+          "enabled": true,
+          "values": [
+            -24,
+            3,
+            135,
+            2
+          ]
+        },
+        {
+          "kind": "echo",
+          "enabled": true,
+          "values": [
+            142,
+            22,
+            19,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "schema": 1,
+      "id": "violet-hall",
+      "name": "Violet Hall",
+      "nameDe": "Violetter Saal",
+      "category": "custom",
+      "description": "A clear voice in a large, damped room.",
+      "descriptionDe": "Eine klare Stimme in einem großen, gedämpften Raum.",
+      "license": "MIT",
+      "version": "1.0.0",
+      "effects": [
+        {
+          "kind": "reverb",
+          "enabled": true,
+          "values": [
+            85,
+            75,
+            31,
+            0
+          ]
+        },
+        {
+          "kind": "equalizer",
+          "enabled": true,
+          "values": [
+            -5,
+            0,
+            4,
+            0
+          ]
+        }
+      ]
+    }
+  ],
+  "boards": [
+    {
+      "name": "Starter Sounds",
+      "version": "1.0.0",
+      "license": "MIT",
+      "id": "starter"
+    }
+  ]
+}

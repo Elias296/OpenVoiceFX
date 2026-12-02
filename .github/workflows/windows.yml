@@ -1,0 +1,82 @@
+name: Windows build and tests
+
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: windows-2025
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: apps/desktop/package-lock.json
+      - name: Prepare Rust
+        run: rustup toolchain install stable --profile minimal --component rustfmt
+      - name: Download pinned CPU runtime
+        run: pwsh -File scripts/prepare-runtime.ps1
+      - name: Rust formatting and tests
+        shell: pwsh
+        run: |
+          cargo fmt --all --check
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          $env:OVFX_TEST_ORT = (Resolve-Path apps/desktop/src-tauri/runtime/onnxruntime.dll).Path
+          cargo test --workspace --locked
+      - name: Frontend and accessibility tests
+        working-directory: apps/desktop
+        shell: pwsh
+        run: |
+          npm ci
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm test
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm exec playwright -- install chromium --only-shell
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          npm run test:e2e
+      - name: Collect dependency notices
+        run: pwsh -File scripts/dependency-notices.ps1
+      - name: Build Windows installer
+        working-directory: apps/desktop
+        run: npm run tauri build -- --bundles nsis
+      - name: Package portable build and checksums
+        run: pwsh -File scripts/package-windows.ps1
+      - uses: actions/upload-artifact@v6
+        with:
+          name: OpenVoiceFX-Windows-x64
+          path: target/distribution/*
+          if-no-files-found: error
+
+  publish:
+    needs: [verify]
+    if: startsWith(github.ref, 'refs/tags/v')
+    runs-on: windows-2025
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v6
+        with:
+          name: OpenVoiceFX-Windows-x64
+          path: artifacts
+      - name: Publish binaries
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPOSITORY: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          gh release view "$env:TAG" --repo "$env:REPOSITORY" *> $null
+          if ($LASTEXITCODE -eq 0) { exit 0 }
+          $files = (Get-ChildItem artifacts -File).FullName
+          gh release create "$env:TAG" --repo "$env:REPOSITORY" --verify-tag --generate-notes @files

@@ -1,0 +1,1047 @@
+[
+  {
+    "schema": 1,
+    "id": "robot",
+    "name": "Robot",
+    "nameDe": "Roboter",
+    "category": "characters",
+    "description": "Metallic vocoder with a precise carrier.",
+    "descriptionDe": "Metallischer Vocoder mit präzisem Träger.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "vocoder",
+        "enabled": true,
+        "values": [
+          108,
+          25,
+          82,
+          0
+        ]
+      },
+      {
+        "kind": "ringModulator",
+        "enabled": true,
+        "values": [
+          56,
+          28,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -27,
+          3,
+          100,
+          6
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "alien",
+    "name": "Alien",
+    "nameDe": "Alien",
+    "category": "characters",
+    "description": "Unstable harmonics from a distant signal.",
+    "descriptionDe": "Schwebende Obertöne aus einem fernen Signal.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          5.5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "formant",
+        "enabled": true,
+        "values": [
+          5,
+          71,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "flanger",
+        "enabled": true,
+        "values": [
+          0.9,
+          3.8,
+          43,
+          51
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "demon",
+    "name": "Demon",
+    "nameDe": "Dämon",
+    "category": "characters",
+    "description": "A low, saturated voice with dark reflections.",
+    "descriptionDe": "Eine tiefe, gesättigte Stimme mit dunklem Hall.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          -8.5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "formant",
+        "enabled": true,
+        "values": [
+          -6,
+          73,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "distortion",
+        "enabled": true,
+        "values": [
+          16,
+          33,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "reverb",
+        "enabled": true,
+        "values": [
+          57,
+          55,
+          18,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "angel",
+    "name": "Angel",
+    "nameDe": "Engel",
+    "category": "characters",
+    "description": "Bright layers in a soft, wide space.",
+    "descriptionDe": "Helle Schichten in einem weichen, weiten Raum.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          4.4,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "chorus",
+        "enabled": true,
+        "values": [
+          0.8,
+          7.5,
+          43,
+          0
+        ]
+      },
+      {
+        "kind": "reverb",
+        "enabled": true,
+        "values": [
+          83,
+          80,
+          40,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -7,
+          1,
+          7,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "ghost",
+    "name": "Ghost",
+    "nameDe": "Geist",
+    "category": "characters",
+    "description": "Hollow resonance and a long trailing echo.",
+    "descriptionDe": "Hohle Resonanz mit einem langen Echo.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "formant",
+        "enabled": true,
+        "values": [
+          4.5,
+          81,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "reverb",
+        "enabled": true,
+        "values": [
+          90,
+          83,
+          56,
+          0
+        ]
+      },
+      {
+        "kind": "echo",
+        "enabled": true,
+        "values": [
+          235,
+          39,
+          28,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "monster",
+    "name": "Monster",
+    "nameDe": "Monster",
+    "category": "characters",
+    "description": "Huge low-end weight and ragged edges.",
+    "descriptionDe": "Massive Tiefen mit rauen Kanten.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          -12,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          10,
+          -5,
+          -9,
+          0
+        ]
+      },
+      {
+        "kind": "distortion",
+        "enabled": true,
+        "values": [
+          23,
+          68,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -23,
+          5,
+          170,
+          2
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "deep",
+    "name": "Deep Voice",
+    "nameDe": "Tiefe Stimme",
+    "category": "timbre",
+    "description": "A clean drop into a lower register.",
+    "descriptionDe": "Ein klarer Sprung ins tiefe Register.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          -4.5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          3,
+          0,
+          -1,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "high",
+    "name": "High Voice",
+    "nameDe": "Hohe Stimme",
+    "category": "timbre",
+    "description": "A clean lift into a higher register.",
+    "descriptionDe": "Ein klarer Sprung ins hohe Register.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          6.4,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -3,
+          0,
+          2,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "chipmunk",
+    "name": "Chipmunk",
+    "nameDe": "Streifenhörnchen",
+    "category": "characters",
+    "description": "Fast, bright and an octave up.",
+    "descriptionDe": "Spritzig, hell und eine Oktave höher.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          12,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "formant",
+        "enabled": true,
+        "values": [
+          10,
+          70,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -8,
+          3,
+          7,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "anime",
+    "name": "Anime Voice",
+    "nameDe": "Anime-Stimme",
+    "category": "characters",
+    "description": "Bright mids and a lifted vocal tone.",
+    "descriptionDe": "Helle Mitten und eine angehobene Stimmlage.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          7.5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "formant",
+        "enabled": true,
+        "values": [
+          4.2,
+          62,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -29,
+          2.4,
+          87,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "cartoon",
+    "name": "Cartoon Voice",
+    "nameDe": "Cartoon-Stimme",
+    "category": "characters",
+    "description": "Bouncy pitch with a chorus wobble.",
+    "descriptionDe": "Federnde Tonhöhe mit Chorus-Schwingung.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          8.5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "chorus",
+        "enabled": true,
+        "values": [
+          4,
+          5.5,
+          61,
+          0
+        ]
+      },
+      {
+        "kind": "bitcrusher",
+        "enabled": true,
+        "values": [
+          11,
+          2,
+          18,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "radio",
+    "name": "Radio",
+    "nameDe": "Radio",
+    "category": "devices",
+    "description": "Warm AM-style midrange and compression.",
+    "descriptionDe": "Warme AM-Mitten mit Kompression.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -20,
+          5,
+          -19,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -28,
+          6,
+          95,
+          3
+        ]
+      },
+      {
+        "kind": "distortion",
+        "enabled": true,
+        "values": [
+          7,
+          20,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "walkie-talkie",
+    "name": "Walkie-Talkie",
+    "nameDe": "Walkie-Talkie",
+    "category": "devices",
+    "description": "Narrow and crunchy handheld transmission.",
+    "descriptionDe": "Schmale, körnige Funkübertragung.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -19,
+          7,
+          -24,
+          0
+        ]
+      },
+      {
+        "kind": "noiseGate",
+        "enabled": true,
+        "values": [
+          -37,
+          99,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "bitcrusher",
+        "enabled": true,
+        "values": [
+          6,
+          4,
+          50,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "megaphone",
+    "name": "Megaphone",
+    "nameDe": "Megafon",
+    "category": "devices",
+    "description": "Projected midrange and a driven cone.",
+    "descriptionDe": "Durchsetzungsstarke Mitten und ein übersteuerter Konus.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -15,
+          10,
+          -10,
+          0
+        ]
+      },
+      {
+        "kind": "distortion",
+        "enabled": true,
+        "values": [
+          17,
+          56,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "delay",
+        "enabled": true,
+        "values": [
+          41,
+          16,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "cave",
+    "name": "Cave Echo",
+    "nameDe": "Höhlen-Echo",
+    "category": "spaces",
+    "description": "Spaced reflections with a long tail.",
+    "descriptionDe": "Weit auseinanderliegende Reflexionen mit langem Ausklang.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "echo",
+        "enabled": true,
+        "values": [
+          280,
+          55,
+          42,
+          0
+        ]
+      },
+      {
+        "kind": "reverb",
+        "enabled": true,
+        "values": [
+          96,
+          84,
+          53,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "underwater",
+    "name": "Underwater",
+    "nameDe": "Unterwasser",
+    "category": "spaces",
+    "description": "Rolled-off highs and a submerged wobble.",
+    "descriptionDe": "Gedämpfte Höhen mit untergetauchter Modulation.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          4,
+          -16,
+          -24,
+          0
+        ]
+      },
+      {
+        "kind": "chorus",
+        "enabled": true,
+        "values": [
+          1.3,
+          12,
+          48,
+          0
+        ]
+      },
+      {
+        "kind": "reverb",
+        "enabled": true,
+        "values": [
+          42,
+          60,
+          26,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "glitch",
+    "name": "Glitch",
+    "nameDe": "Glitch",
+    "category": "devices",
+    "description": "Broken edges and pulsing digital texture.",
+    "descriptionDe": "Gebrochene Kanten und pulsierende digitale Textur.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "ringModulator",
+        "enabled": true,
+        "values": [
+          13,
+          70,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "bitcrusher",
+        "enabled": true,
+        "values": [
+          4,
+          22,
+          82,
+          0
+        ]
+      },
+      {
+        "kind": "echo",
+        "enabled": true,
+        "values": [
+          84,
+          23,
+          27,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "cyborg",
+    "name": "Cyborg",
+    "nameDe": "Cyborg",
+    "category": "characters",
+    "description": "Half voice, half metallic machinery.",
+    "descriptionDe": "Eine Mischung aus Stimme und metallischer Maschine.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "pitch",
+        "enabled": true,
+        "values": [
+          -2.5,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "ringModulator",
+        "enabled": true,
+        "values": [
+          103,
+          49,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "vocoder",
+        "enabled": true,
+        "values": [
+          74,
+          15,
+          37,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -23,
+          3,
+          110,
+          4
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "space",
+    "name": "Space",
+    "nameDe": "Weltraum",
+    "category": "spaces",
+    "description": "A drifting voice in a long, bright field.",
+    "descriptionDe": "Eine schwebende Stimme in einem langen, hellen Hall.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "flanger",
+        "enabled": true,
+        "values": [
+          0.2,
+          6.8,
+          62,
+          55
+        ]
+      },
+      {
+        "kind": "echo",
+        "enabled": true,
+        "values": [
+          355,
+          50,
+          45,
+          0
+        ]
+      },
+      {
+        "kind": "reverb",
+        "enabled": true,
+        "values": [
+          100,
+          88,
+          49,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "autotune",
+    "name": "Autotune",
+    "nameDe": "Autotune",
+    "category": "timbre",
+    "description": "Chromatic pitch correction with a quick glide.",
+    "descriptionDe": "Chromatische Tonhöhenkorrektur mit schnellem Übergang.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "autotune",
+        "enabled": true,
+        "values": [
+          -1,
+          100,
+          8,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -26,
+          2,
+          105,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "telephone",
+    "name": "Telephone",
+    "nameDe": "Telefon",
+    "category": "devices",
+    "description": "Narrow speech band with light compression.",
+    "descriptionDe": "Schmales Sprachband mit leichter Kompression.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -24,
+          4,
+          -21,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -34,
+          4,
+          79,
+          3
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "eight-bit",
+    "name": "8-Bit",
+    "nameDe": "8-Bit",
+    "category": "devices",
+    "description": "Low resolution and retro sample hold.",
+    "descriptionDe": "Niedrige Auflösung mit Retro-Sample-Hold.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "bitcrusher",
+        "enabled": true,
+        "values": [
+          5,
+          15,
+          92,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -11,
+          3,
+          4,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "whisper",
+    "name": "Whisper",
+    "nameDe": "Flüstereffekt",
+    "category": "timbre",
+    "description": "A breathy noise carrier with soft highs.",
+    "descriptionDe": "Ein luftiger Rauschträger mit weichen Höhen.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "vocoder",
+        "enabled": true,
+        "values": [
+          96,
+          100,
+          93,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -16,
+          1,
+          6,
+          0
+        ]
+      },
+      {
+        "kind": "noiseSuppression",
+        "enabled": true,
+        "values": [
+          28,
+          -64,
+          0,
+          0
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "distorted",
+    "name": "Distorted Voice",
+    "nameDe": "Verzerrte Stimme",
+    "category": "timbre",
+    "description": "Saturated peaks and aggressive presence.",
+    "descriptionDe": "Gesättigte Spitzen mit aggressiver Präsenz.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "distortion",
+        "enabled": true,
+        "values": [
+          30,
+          90,
+          0,
+          0
+        ]
+      },
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          -4,
+          5,
+          3,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -22,
+          5,
+          110,
+          1
+        ]
+      }
+    ]
+  },
+  {
+    "schema": 1,
+    "id": "bass-boost",
+    "name": "Bass Boost",
+    "nameDe": "Bass Boost",
+    "category": "timbre",
+    "description": "Round low frequencies with controlled peaks.",
+    "descriptionDe": "Runde Tiefen mit kontrollierten Spitzen.",
+    "license": "MIT",
+    "version": "1.0.0",
+    "effects": [
+      {
+        "kind": "equalizer",
+        "enabled": true,
+        "values": [
+          12,
+          -1,
+          -2,
+          0
+        ]
+      },
+      {
+        "kind": "compressor",
+        "enabled": true,
+        "values": [
+          -21,
+          3.7,
+          140,
+          1
+        ]
+      }
+    ]
+  }
+]

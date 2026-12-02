@@ -1,0 +1,31 @@
+[workspace]
+members = ["apps/desktop/src-tauri", "crates/audio-engine", "crates/audio-effects", "crates/audio-routing", "crates/voice-conversion", "crates/soundboard"]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license = "MIT"
+
+[workspace.dependencies]
+serde = { version = "1", features = ["derive", "rc"] }
+serde_json = "1"
+cpal = "0.18"
+rtrb = "0.3"
+tempfile = "3"
+audio-effects = { path = "crates/audio-effects" }
+audio-engine = { path = "crates/audio-engine" }
+audio-routing = { path = "crates/audio-routing" }
+soundboard = { path = "crates/soundboard" }
+voice-conversion = { path = "crates/voice-conversion" }
+
+[profile.release]
+strip = "symbols"
+lto = "thin"
+
+[profile.dev]
+debug = 0
+
+[profile.test]
+debug = 0
